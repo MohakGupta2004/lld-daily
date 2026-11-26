@@ -1,0 +1,9 @@
+node_modules/
+.next/
+dist/
+.expo/
+/mobile/android/
+/mobile/ios/
+.data/
+*.tsbuildinfo
+.DS_Store

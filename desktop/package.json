@@ -1,6 +1,6 @@
 {
   "name": "lld-daily-desktop",
-  "version": "1.0.0",
+  "version": "1.0.1",
   "private": true,
   "scripts": {
     "dev": "next dev",
@@ -47,7 +47,8 @@
       "!.next/cache/**",
       "!node_modules/@next/swc-*/**",
       "!node_modules/@img/**",
-      "!node_modules/next/dist/docs/**"
+      "!node_modules/next/dist/docs/**",
+      "scripts/**"
     ],
     "mac": {
       "category": "public.app-category.education",
@@ -73,6 +74,7 @@
       "category": "Education",
       "icon": "build/icon.png"
     },
-    "artifactName": "LLD-Daily-${version}-${os}-${arch}.${ext}"
+    "artifactName": "LLD-Daily-${version}-${os}-${arch}.${ext}",
+    "afterPack": "scripts/adhoc-sign.js"
   }
 }
